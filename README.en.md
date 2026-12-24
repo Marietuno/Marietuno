@@ -15,7 +15,7 @@ ads and no telemetry.
 | **[Barrendero](https://github.com/Marietuno/barrendero)** | A Windows cleaner and optimizer in a single file | Rust |
 | **[Puente](https://github.com/Marietuno/puente)** | Brings your phone's internet to an Android car head unit: no SIM, no hotspot, no root. Early version | Kotlin, Rust |
 | **[Asesor Fiscal](https://github.com/Marietuno/asesor-fiscal)** | Analyses your spending, estimates Spanish income tax and helps you save, without your data leaving your device | Rust, Tauri |
-| **[Ondara](https://github.com/Marietuno/Ondara)** | A YouTube Music client for Android and Windows, based on [Metrolist](https://github.com/MetrolistGroup/Metrolist) | Kotlin |
+| **[Ondara](https://github.com/Marietuno/Ondara)** | Your YouTube Music on Android and Windows, without ads | Kotlin |
 
 Barrendero and Asesor Fiscal have a Spanish-only interface; their documentation is also in English.
 

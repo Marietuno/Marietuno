@@ -15,7 +15,7 @@ cuentas, sin anuncios y sin telemetría.
 | **[Barrendero](https://github.com/Marietuno/barrendero)** | Limpiador y optimizador de Windows en un solo archivo | Rust |
 | **[Puente](https://github.com/Marietuno/puente)** | Lleva el internet del móvil a la pantalla Android del coche, sin SIM, sin zona wifi y sin root. Versión temprana | Kotlin, Rust |
 | **[Asesor Fiscal](https://github.com/Marietuno/asesor-fiscal)** | Analiza tus gastos, estima tu IRPF y te ayuda a ahorrar, sin que tus datos salgan de tu equipo | Rust, Tauri |
-| **[Ondara](https://github.com/Marietuno/Ondara)** | Cliente de YouTube Music para Android y Windows, basado en [Metrolist](https://github.com/MetrolistGroup/Metrolist) | Kotlin |
+| **[Ondara](https://github.com/Marietuno/Ondara)** | Tu música de YouTube Music en Android y Windows, sin anuncios | Kotlin |
 
 ## Úsalos con libertad
 
